@@ -8,6 +8,8 @@ A quiet, ad-free home screen for Android TV. Put your two favourite apps on the 
 
 ![LoungeDial home screen with Plex and YouTube](assets/home.png)
 
+[Website and quick tour](https://cerealnose.github.io/LoungeDial/) · [Share your test results](https://cerealnose.github.io/LoungeDial/#feedback)
+
 ## Compatibility
 
 Android TV 8.0 or later with a directional remote. This free binary beta appears as 0.1-preview in Android. Source code is private. Use the APK under Releases to install.
@@ -47,3 +49,4 @@ If you want to remove this beta and its favourites after restoring Home, run `ad
 ## [Report a test or bug](https://github.com/CerealNose/LoungeDial/issues/new)
 
 Include the device model, Android version, what happened when pressing Home after a restart and whether changing both favourites worked. Leave out personal data, IP addresses, device serials and account details. Independent app, unaffiliated with streaming providers and TV manufacturers.
+
