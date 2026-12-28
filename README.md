@@ -2,6 +2,8 @@
 
 <img src="assets/logo.png" width="240" alt="LoungeDial">
 
+[![Join Jarvis Pocket Works Testers](https://img.shields.io/badge/Join-Jarvis_Pocket_Works_Testers-673AB7?logo=googlegroups&logoColor=white)](https://groups.google.com/g/jarvis-pocket-works-testers)
+
 A quiet, ad-free home screen for Android TV. Put your two favourite apps on the remote’s Up and Down path, with the clock, all your apps and Settings close by. Plex and YouTube are the starting shortcuts. LoungeDial provides no streams and leaves ads inside other apps unchanged.
 
 **[Download LoungeDial.apk](https://github.com/CerealNose/LoungeDial/releases/download/v0.1.0-beta.1/LoungeDial.apk)** · [SHA-256](https://github.com/CerealNose/LoungeDial/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) · [Privacy](PRIVACY.md) · [Feedback](https://github.com/CerealNose/LoungeDial/issues)
